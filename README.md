@@ -53,7 +53,7 @@ AI-CHATBOT_OLLAMA_Gemini/
 ### 1. Download or clone the repository
 
 ```bash
-git clone https://github.com/sayansau496/AI-CHATBOT_OLLAMA_Gemini.git
+git clone https://github.com/Sudipa-roy/AI-CHATBOT_OLLAMA_Gemini.git
 cd AI-CHATBOT_OLLAMA_Gemini
 ```
 
